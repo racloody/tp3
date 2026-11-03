@@ -1,7 +1,13 @@
+body {
+  font-family: Roboto;
+  background-color: #131314;
+  color: #fff;
+}
 main .container {
   display: grid;
   grid-template-columns: repeat(12, 1fr);
   gap: 20px;
+  
 }
 
 main .left {
@@ -36,6 +42,7 @@ nav .container ul {
 .logo {
   font-size: 24px;
   font-weight: bold;
+
 }
 
 nav .container .actions {
@@ -45,8 +52,18 @@ nav .container .actions {
 }
 
 .btn {
-  background-color: #000;
-  color: #fff;
+  background-color: #fff;
+  color: #494d53;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 20px; 
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #F587E2;
+  color: #000;
   border: none;
   padding: 8px 20px;
   border-radius: 20px; 
@@ -55,10 +72,15 @@ nav .container .actions {
 }
 
 .search{
-  border: #000;
+  background-color: #494d53;
+  border: none;
+  outline: none;
+
   display: flex;
   margin-top: 40px;
   width: fit-content;
+
+
 }
 
 .search input {
@@ -79,6 +101,16 @@ button {
   padding: 0 8px;
   height: 36px;
 
+}
+button:hover {
+  font-size: larger;
+  background-color: #000000 ;
+  color: #faf6f6;
+  box-sizing: border-box;
+  cursor: pointer;  
+
+  padding: 0 8px;
+  height: 36px;
 }
 
 .item {

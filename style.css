@@ -1,0 +1,255 @@
+/*
+  Styles globaux du site PinkWhale.
+  Le code a été simplifié pour rester lisible et facile à modifier.
+*/
+
+:root {
+  --bg-dark: rgba(0, 0, 0, 0.8);
+  --pink: #d82da5;
+  --pink-dark: #b91d86;
+  --text-light: #ffffff;
+  --text-soft: #e4e4e4;
+  --border-pink: rgba(216, 45, 165, 0.4);
+}
+
+html {
+  font-size: 62.5%;
+  background: url("background.jpg") center center no-repeat fixed;
+  background-size: cover;
+}
+
+body {
+  max-width: 80%;
+  margin: 20px auto;
+  font-size: 1.5em;
+  line-height: 1.6;
+  font-weight: 400;
+  font-family: "Roboto", "HelveticaNeue", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  color: var(--text-light);
+}
+
+a {
+  color: var(--pink);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--text-light);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin-top: 0;
+  margin-bottom: 2rem;
+  line-height: 1.2;
+  font-weight: 300;
+}
+
+h1 {
+  font-size: 3.6rem;
+  font-weight: 700;
+}
+
+h2 {
+  font-size: 3rem;
+}
+
+h3 {
+  font-size: 2.4rem;
+}
+
+p {
+  margin: 0 0 1.5em;
+}
+
+.italic {
+  font-style: italic;
+}
+
+header,
+main,
+footer {
+  background: var(--bg-dark);
+  padding: 25px;
+  color: var(--text-light);
+}
+
+nav ul,
+.product-meta,
+.nutrition-box ul,
+#contacts-ul,
+.contacts2ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.main-menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.main-menu a {
+  font-size: 2rem;
+  color: #cfd2da;
+  border-bottom: 3px solid transparent;
+}
+
+.main-menu a.active,
+.main-menu a:hover {
+  color: var(--text-light);
+  border-bottom-color: var(--pink);
+}
+
+.content-region {
+  min-height: 200px;
+}
+
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.product-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-pink);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.24);
+}
+
+.product-image {
+  height: 170px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-start;
+  padding: 12px;
+}
+
+.product-image--fraise {
+  background: linear-gradient(135deg, #ff7ac5, #ff3d8d);
+}
+
+.product-image--citron {
+  background: linear-gradient(135deg, #ffe66a, #f9c74f);
+}
+
+.product-image--mangue {
+  background: linear-gradient(135deg, #ffd166, #ff8c42);
+}
+
+.product-badge {
+  background: rgba(0, 0, 0, 0.55);
+  color: var(--text-light);
+  font-size: 1.2rem;
+  font-weight: 700;
+  padding: 6px 10px;
+  border-radius: 999px;
+}
+
+.product-body {
+  padding: 18px 16px 16px;
+}
+
+.product-body h3 {
+  margin-bottom: 10px;
+}
+
+.product-body p {
+  color: var(--text-soft);
+  font-size: 1.4rem;
+}
+
+.product-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 18px;
+}
+
+.product-meta li {
+  background: rgba(216, 45, 165, 0.12);
+  border: 1px solid rgba(216, 45, 165, 0.3);
+  border-radius: 999px;
+  padding: 5px 9px;
+  font-size: 1.1rem;
+  color: #f7d7ef;
+}
+
+.nutrition-box {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin-bottom: 16px;
+}
+
+.nutrition-box p {
+  margin: 0 0 8px;
+  color: #f5d8ec;
+  font-size: 1.25rem;
+}
+
+.nutrition-box ul {
+  display: grid;
+  gap: 4px;
+}
+
+.nutrition-box li {
+  color: #e6e6e6;
+  font-size: 1.15rem;
+}
+
+.product-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.product-price {
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.product-footer button {
+  background: var(--pink);
+  border: none;
+  border-radius: 8px;
+  padding: 10px 14px;
+  color: var(--text-light);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.product-footer button:hover {
+  background: var(--pink-dark);
+}
+
+#contacts-ul {
+  display: grid;
+  gap: 16px;
+}
+
+.contacts2ul {
+  margin-top: 8px;
+  display: grid;
+  gap: 4px;
+}
+
+.show {
+  display: block;
+}
