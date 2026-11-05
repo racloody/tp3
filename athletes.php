@@ -1,5 +1,7 @@
 <?php
-
+$name = "PinkWhale";
+$subscriptionOpen = False;
+$sports = array();
 echo '
 <html>
     <head>
@@ -14,7 +16,7 @@ echo '
     <body>
     <nav>
         <div class="container">
-            <div class="logo">',$name,'</div>
+            <div class="logo">', $name, '</div>
             <ul>
                 <li>Triathlon</li>
                 <li>Base Jumping</li>
@@ -23,7 +25,14 @@ echo '
             </ul>
             <div class="actions">
                 <span>Login</span>
-                <button class="btn">Subscribe</button>
+                ';
+if ($subscriptionOpen) {
+    echo '<button class="btn">Subscribe</button>';
+} else {
+    echo '<button class="btn">Subscribtions closed</button>';
+}
+echo '
+                
             </div>
         </div>
     </nav>
@@ -60,5 +69,5 @@ echo '
         </ul>
     </footer>
 </html>';
-echo"Cette page est en php";
-    ?>
+
+?>
