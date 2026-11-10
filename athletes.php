@@ -5,8 +5,8 @@ $sports = array();
 echo '
 <html>
     <head>
-        <title>Atshletes</title>
-        <link rel="stylesheet" type="text/css" href="styles.css"/>
+        <title>Athletes</title>
+        <link rel="stylesheet" type="text/css" href="styles-athletes.css"/>
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <meta name="charset" content="UTF-8">
@@ -16,7 +16,7 @@ echo '
     <body>
     <nav>
         <div class="container">
-            <div class="logo">', $name, '</div>
+            <div class="logo"><a href="index.php">', $name, '</a></div>
             <ul>
                 <li>Triathlon</li>
                 <li>Base Jumping</li>
