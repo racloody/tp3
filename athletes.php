@@ -1,7 +1,8 @@
 <?php
 $name = "PinkWhale";
 $subscriptionOpen = False;
-$sports = array();
+$sports = array("triathlon", "base jumping", "cycling", "ultra running");
+echo $sports[2];
 echo '
 <html>
     <head>
