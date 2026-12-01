@@ -1,8 +1,10 @@
 <?php
 $name = "PinkWhale";
 $subscriptionOpen = False;
-$sports = array("triathlon", "base jumping", "cycling", "ultra running");
-echo $sports[2];
+$sports = array("Triathlon", "Base jumping", "Cycling", "Ultra running");
+$athlete = ["name" => "Kristian", "sport" => "Triathlon", "country" => "Norway", "sponsored" => "True"];
+
+
 echo '
 <html>
     <head>
@@ -19,10 +21,13 @@ echo '
         <div class="container">
             <div class="logo"><a href="index.php">', $name, '</a></div>
             <ul>
-                <li>Triathlon</li>
-                <li>Base Jumping</li>
-                <li>Cycling</li>
-                <li>Ultra Running</li>
+                ';
+foreach ($sports as $sport) {
+    echo '<li>';
+    echo (htmlspecialchars($sport));
+    echo '</li>';
+}
+echo '
             </ul>
             <div class="actions">
                 <span>Login</span>
@@ -30,7 +35,7 @@ echo '
 if ($subscriptionOpen) {
     echo '<button class="btn">Subscribe</button>';
 } else {
-    echo '<button class="btn">Subscribtions closed</button>';
+    echo '<button class="btn-closed">Subscribtions closed</button>';
 }
 echo '
                 
@@ -45,13 +50,18 @@ echo '
                         The.<br/>
                         Best.<br/>
                     </h1>
-                    <div class="search">
-                        <input type="text" placeholder="Find an Athlete">
-                        <button>Go</button>
+                    <div class="search" method="get">
+                        <input type="text" placeholder="Find an Athlete" name="nom">
+                        <button class="search-btn">Go</button>
                     </div>
                 </div>
                 <div class="right">
-                    <div class="item" style="background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTugenxL2GyE2hXTUiEAAbt6lZemUMz7WFDQA&usqp=CAU)">Kristian</div>
+                    <div class="item" style="background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTugenxL2GyE2hXTUiEAAbt6lZemUMz7WFDQA&usqp=CAU)">';
+foreach ($athlete as $a) {
+    echo (htmlspecialchars($a)) . "<br>";
+}
+;
+echo '</div>
                     <div class="item" style="background-image:
                         url(https://img.redbull.com/images/c_crop,x_0,y_843,h_5202,w_5202/c_fill,w_200,h_200/q_auto,f_auto/redbullcom/2021/7/22/jwzgimx0rxuuugfd0zs9/lucy-charles-barclay-2021)">Lucy</div>
                     <div class="item" style="background-image:

@@ -14,10 +14,12 @@ main .container {
 a {
   all: unset;
 }
+
 a:hover {
-  color : #ede3ee;
+  color: #ede3ee;
   cursor: pointer;
 }
+
 main .left {
   grid-column: 1 / 4;
 }
@@ -79,8 +81,29 @@ nav .container .actions {
   cursor: pointer;
 }
 
+.btn-closed {
+  background-color: #ffdef9ec;
+  color: #1d1b1b;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-closed:hover {
+  background-color: #ffdef9ec;
+  color: #1d1b1b;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
 .search {
-  background-color: #494d53;
+
   border: none;
   outline: none;
 
@@ -96,9 +119,14 @@ nav .container .actions {
   height: 36px;
   padding: auto;
   text-align: center;
-
+  border-radius: 20px;
 }
 
+.search-btn {
+  margin-left: 10px;
+  outline: none;
+  box-shadow: none;
+}
 
 button {
   background-color: #F587E2;
@@ -108,19 +136,11 @@ button {
   font-size: large;
   padding: 0 8px;
   height: 36px;
+  border-radius: 3px;
 
 }
 
-button:hover {
-  font-size: larger;
-  background-color: #000000;
-  color: #faf6f6;
-  box-sizing: border-box;
-  cursor: pointer;
 
-  padding: 0 8px;
-  height: 36px;
-}
 
 .item {
   transition: 0.3s ease;
